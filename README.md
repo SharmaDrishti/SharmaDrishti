@@ -1,33 +1,33 @@
 <p align="center">
-  <img src="./assets/profile/intro.svg" width="890" alt="Drishti Sharma. Somewhere between art and algorithms. An illustrated ship under sail. Data Science &amp; Artificial Intelligence at Florida International University, Miami, FL." />
+  <img src="./assets/lily-profile/intro.gif" width="890" alt="Drishti Sharma. Somewhere between art and algorithms. Data Science and Artificial Intelligence at Florida International University, Miami, FL. Animated pink and crimson lilies." />
 </p>
 
 <p align="center">
-  <a id="mnemoai" href="https://github.com/drishtisharma/MnemoAI">
-    <img src="./assets/profile/mnemoai.svg" width="890" alt="MnemoAI repository. Open-source AI memory infrastructure in development. The animated diagram shows active, dormant, and recovered memory. Focus on Python, AI infrastructure, memory systems, and information retrieval." />
+  <a id="mnemoai" href="https://github.com/SharmaDrishti/MnemoAI">
+    <img src="./assets/lily-profile/mnemoai.gif" width="890" alt="MnemoAI repository. Can AI forget without losing what it once knew? Open-source AI memory infrastructure exploring retention, forgetting, and memory recovery. The diagram follows active, dormant, and recovered memory." />
   </a>
 </p>
 
 <p align="center">
-  <a id="repolens" href="https://github.com/drishtisharma/RepoLens">
-    <img src="./assets/profile/repolens.svg" width="890" alt="RepoLens repository. An AI-powered tool in development. The diagram shows a GitHub repository flowing through an AI lens into Architecture Map, Plain Walkthrough, and Visual Flow outputs. Focus on Python, React, LLMs, and generative AI." />
+  <a id="repolens" href="https://github.com/SharmaDrishti/RepoLens">
+    <img src="./assets/lily-profile/repolens.gif" width="890" alt="RepoLens repository. Turns GitHub repositories into visual maps and plain-language walkthroughs. The diagram follows a GitHub repository through an AI lens to an architecture map, plain walkthrough, and visual flow." />
   </a>
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(max-width: 540px)" srcset="./assets/profile/technical-mobile.svg" />
-    <img src="./assets/profile/technical.svg" width="890" alt="Technical Universe. A vertical quest map linking three islands, with areas of interest alongside. Languages and data: Python, Java, R, and SQL. Web: JavaScript, HTML &amp; CSS, and React. Version control: Git &amp; GitHub. Interests include artificial intelligence, machine learning, data science, generative AI, AI memory systems, multi-agent orchestration, and open-source development." />
-  </picture>
+  <img src="./assets/lily-profile/technical.gif" width="890" alt="Technical Universe. Languages and data include Python, Java, R, and SQL. Web tools include JavaScript, HTML, CSS, and React. Version control includes Git and GitHub. Interests include artificial intelligence, machine learning, data science, generative AI, AI memory systems, multi-agent orchestration, and open-source development. Animated lines branch from a pink and crimson lily to the skill groups." />
 </p>
 
 <p align="center">
-  <img src="./assets/profile/beyond.svg" width="890" alt="Beyond the code. I study data science and AI. I also write poetry and paint. I’m drawn to where logic and creativity meet." />
+  <img src="./assets/lily-profile/beyond.gif" width="890" alt="Beyond the Code. I study data science and AI. I also write poetry and paint. I’m drawn to where logic and creativity meet. Burnt-orange pigment spreads across an open sketchbook." />
 </p>
 
-<!-- Replace these placeholder URLs with your contact details before publishing. -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/your-linkedin-handle">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:your.email@example.com">Email</a> &nbsp;·&nbsp;
-  <a href="https://your-portfolio-url.example.com">Portfolio</a>
+  <img src="./assets/lily-profile/contact.gif" width="890" alt="Let’s connect. Email, LinkedIn, and GitHub are listed below. A note rises from a midnight-blue envelope." />
+</p>
+
+<p align="center">
+  <a href="mailto:drishtisharma2805@gmail.com">Email</a> &nbsp;·&nbsp;
+  <a href="https://github.com/SharmaDrishti">GitHub</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/drishtisharma8005/">LinkedIn</a>
 </p>

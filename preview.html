@@ -70,58 +70,62 @@
     .contact a { color: var(--link); text-underline-offset: 3px; }
   </style>
 </head>
-<body>
+<body class="dark">
   <header class="toolbar">
     <strong>GitHub profile preview</strong>
     <div class="controls">
-      <button id="replay-hero" type="button">Replay ship entrance</button>
+      <button id="replay-animation" type="button">Replay animations</button>
       <button id="view-mobile" type="button" aria-pressed="false">Mobile width</button>
-      <button id="view-dark" type="button" aria-pressed="false">Dark backdrop</button>
+      <button id="view-dark" type="button" aria-pressed="true">Dark backdrop</button>
     </div>
   </header>
   <main>
     <p align="center">
-      <img id="profile-hero" src="./assets/maritime/intro.svg" width="890" alt="Drishti Sharma. Somewhere between art and algorithms. An illustrated ship under sail. Data Science &amp; Artificial Intelligence at Florida International University, Miami, FL." />
+      <img src="./assets/lily-profile/intro.gif" width="890" alt="Drishti Sharma. Somewhere between art and algorithms. Data Science and Artificial Intelligence at Florida International University, Miami, FL. Animated pink and crimson lilies." />
     </p>
 
     <p align="center">
-      <a id="mnemoai" href="https://github.com/drishtisharma/MnemoAI">
-        <img src="./assets/maritime/mnemoai.svg" width="890" alt="MnemoAI repository. Open-source AI memory infrastructure in development. The animated diagram shows active, dormant, and recovered memory. Focus on Python, AI infrastructure, memory systems, and information retrieval." />
+      <a id="mnemoai" href="https://github.com/SharmaDrishti/MnemoAI">
+        <img src="./assets/lily-profile/mnemoai.gif" width="890" alt="MnemoAI repository. Can AI forget without losing what it once knew? Open-source AI memory infrastructure exploring retention, forgetting, and memory recovery. The diagram follows active, dormant, and recovered memory." />
       </a>
     </p>
 
     <p align="center">
-      <a id="repolens" href="https://github.com/drishtisharma/RepoLens">
-        <img src="./assets/maritime/repolens.svg" width="890" alt="RepoLens repository. An AI-powered tool in development. The diagram shows a GitHub repository flowing through an AI lens into Architecture Map, Plain Walkthrough, and Visual Flow outputs. Focus on Python, React, LLMs, and generative AI." />
+      <a id="repolens" href="https://github.com/SharmaDrishti/RepoLens">
+        <img src="./assets/lily-profile/repolens.gif" width="890" alt="RepoLens repository. Turns GitHub repositories into visual maps and plain-language walkthroughs. The diagram follows a GitHub repository through an AI lens to an architecture map, plain walkthrough, and visual flow." />
       </a>
     </p>
 
     <p align="center">
-      <picture id="chart-layout">
-        <source media="(max-width: 540px)" srcset="./assets/maritime/technical-mobile.svg" />
-        <img src="./assets/maritime/technical.svg" width="890" alt="Technical Universe. A vertical quest map linking three islands, with areas of interest alongside. Languages and data: Python, Java, R, and SQL. Web: JavaScript, HTML &amp; CSS, and React. Version control: Git &amp; GitHub. Interests include artificial intelligence, machine learning, data science, generative AI, AI memory systems, multi-agent orchestration, and open-source development." />
-      </picture>
+      <img src="./assets/lily-profile/technical.gif" width="890" alt="Technical Universe. Languages and data include Python, Java, R, and SQL. Web tools include JavaScript, HTML, CSS, and React. Version control includes Git and GitHub. Interests include artificial intelligence, machine learning, data science, generative AI, AI memory systems, multi-agent orchestration, and open-source development. Animated lines branch from a pink and crimson lily to the skill groups." />
     </p>
 
     <p align="center">
-      <img src="./assets/maritime/beyond.svg" width="890" alt="Beyond the code. I study data science and AI. I also write poetry and paint. I’m drawn to where logic and creativity meet." />
+      <img src="./assets/lily-profile/beyond.gif" width="890" alt="Beyond the Code. I study data science and AI. I also write poetry and paint. I’m drawn to where logic and creativity meet. Burnt-orange pigment spreads across an open sketchbook." />
+    </p>
+
+    <p align="center">
+      <img src="./assets/lily-profile/contact.gif" width="890" alt="Let’s connect. Email, LinkedIn, and GitHub are listed below. A note rises from a midnight-blue envelope." />
     </p>
 
     <p class="contact" aria-label="Contact links">
-      <a href="https://www.linkedin.com/in/your-linkedin-handle">LinkedIn</a> &nbsp;·&nbsp;
-      <a href="mailto:your.email@example.com">Email</a> &nbsp;·&nbsp;
-      <a href="https://your-portfolio-url.example.com">Portfolio</a>
+      <a href="mailto:drishtisharma2805@gmail.com">Email</a> &nbsp;·&nbsp;
+      <a href="https://github.com/SharmaDrishti">GitHub</a> &nbsp;·&nbsp;
+      <a href="https://www.linkedin.com/in/drishtisharma8005/">LinkedIn</a>
     </p>
   </main>
   <script>
-    const hero = document.getElementById('profile-hero');
-    const source = hero.getAttribute('src');
-    const chart = document.querySelector('#chart-layout source');
-    const phoneMedia = chart.media;
+    const animations = [...document.querySelectorAll('main img')].map(image => ({
+      image,
+      source: image.getAttribute('src'),
+    }));
     let replay = 0;
 
-    document.getElementById('replay-hero').addEventListener('click', () => {
-      hero.src = `${source}?replay=${++replay}`;
+    document.getElementById('replay-animation').addEventListener('click', () => {
+      replay += 1;
+      for (const { image, source } of animations) {
+        image.src = `${source}?replay=${replay}`;
+      }
     });
 
     for (const mode of ['mobile', 'dark']) {
@@ -129,7 +133,6 @@
       button.addEventListener('click', () => {
         const enabled = document.body.classList.toggle(mode);
         button.setAttribute('aria-pressed', String(enabled));
-        if (mode === 'mobile') chart.media = enabled ? 'all' : phoneMedia;
       });
     }
   </script>
